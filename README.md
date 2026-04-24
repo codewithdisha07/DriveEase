@@ -8,9 +8,6 @@ A full-stack car rental platform built with React + Node.js/Express + SQLite.
 - 💳 **Razorpay Payments** — Real payment gateway with order creation + verification
 - 🔄 **Refund System** — Cancel booking → auto Razorpay refund API call
 - 📧 **Email Notifications** — Beautiful HTML emails via Nodemailer (booking + refund)
-- 🐛 **Bug Fixed** — snake_case → camelCase middleware (was breaking all car data)
-- 🐛 **Bug Fixed** — Reviews URL was wrong (`/reviews/${id}` → `/reviews?carId=${id}`)
-- 🚗 **Smart Car Images** — Auto-selects images based on fuel type (EV, SUV, Luxury, etc.)
 - 🏷️ **Car Categories** — Filter by SUV, Electric, Luxury, Sedan, MPV, Hatchback
 - ⚡ **Framer Motion** — Smooth animations on every page
 
