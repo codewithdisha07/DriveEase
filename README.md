@@ -153,10 +153,3 @@ DriveEase/
 
 ---
 
-## 🎨 Design System
-
-- **Background**: `#05060a` (near-black)
-- **Cards**: `rgba(255,255,255,0.04)` glass with `backdrop-blur-xl`
-- **Borders**: `rgba(255,255,255,0.08)`
-- **Accent**: `indigo-600` → `violet-600` gradient
-- **Fonts**: Sora (headings) + Plus Jakarta Sans (body)
