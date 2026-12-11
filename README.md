@@ -38,24 +38,6 @@ npm run dev
 
 ---
 
-## ⚙️ Environment Variables (`backend/.env`)
-
-```env
-PORT=8080
-FRONTEND_URL=http://localhost:5173
-SESSION_SECRET=your-long-random-secret
-
-# Razorpay (from https://dashboard.razorpay.com)
-RAZORPAY_KEY_ID=rzp_test_xxxxxxxxxxxx
-RAZORPAY_KEY_SECRET=xxxxxxxxxxxxxxxxxxxxxxxx
-
-# Gmail — use App Password (not your real password)
-# Enable 2FA → Google Account → App Passwords → Generate
-EMAIL_USER=youremail@gmail.com
-EMAIL_PASS=xxxx-xxxx-xxxx-xxxx
-EMAIL_FROM=DriveEase <noreply@driveease.com>
-```
-
 > 💡 Payments and emails work without .env configured — they just skip gracefully.
 
 ---
